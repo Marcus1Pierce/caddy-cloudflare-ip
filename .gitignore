@@ -1,1 +1,4 @@
 .idea
+caddy
+xcaddy
+*.test
